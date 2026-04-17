@@ -1,0 +1,312 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Tel_Fiche_Nouveau_Produit
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Tel_Fiche_Nouveau_Produit
+ identifier : 0x29c6903307238771
+ internal_properties : IQAAACAAAADc79IVgiWpZTITi+KRLl8HK7vu3ZAJ3OcFimoMus15UWoZvL2VAQQpiimIyDLNm8ZHYezeGiNmSdhl6aXNvJoA4y5+73DDagqZSOAjVVOuO7XEk7A/Cz0hxiIhfxhAgnZwPvWYWSMZUN3hQjXa8XWAwlVBFJM9u74AHlBnKAR8SRN7rz+kAHr05sOTI7Wme9utMYec8cA0rqE9pqZvaVQW+o+0eqx22MpGFqRkHxqaSnDSVHZ+goSijmN3yLVhVFcpBGOxe91RHSEfl110KPKq01RXxe8s+bq0pPzxy/CCVLG7M0YDrPA7y877WxABqg7IyiPGXFDznQSNAvjdemFEadC861uUURrZqYlGyE7DCJ+EeZEdUmI81zF0cRFb0UXzIeuKQzfrDSOmZJ7Q74PFX/ObS1ShmJaUYpcD7RPJhSOJ37FPJVr6kdpdxOdm3cU4EQgM5PX/QE+7hJ8/Wmm9zox10t2XUvve9r1L5Vo3++IKVdV6SY9ST9cH6H/gOatVQE9U9rnXfOA8g7Qj9JeyCCN/ZggW/vOS+96aVYDZHNSdtPzMHa0LFmnACbAXZOFXILxC8biYrQxpH0m6UTbtBijrVwgdURAwb58BsR7UsLL+bIo4N3X73ZS4w0EUzxMhzix4npIVMWqXtsw39SgmCuEG2DY69D1MqeaRLEwwoxvF8bTNn2eCr2lRyiw0arSC9rKZJ6U1MvkQJkMhIMCncaGNqY2ncaLdsXaUM9pUig/4WMIcEaKHtPUoV64XTbW2kpQZR0heTt3RflQmf1AlQN5/1f7cLwLahkiBMPc3nHGWUy/b
+ properties :
+  width : 360
+  height : 569
+  heightMin : 650
+ controls :
+  -
+    name : SAI_Description
+    identifier : 0x29c6903307268771
+    internal_properties : IQAAACAAAABMJmqWxjNoxLRFMqKUiiTH/1BwzNwk3s96Q3xHiEX3gPsJWkyQCxk4m/9oqwFeftfuaGsNUeXvMoA/X3eGEvh5UWWtIaeXPq9hemcfgL2yzQK2mSufL0ndcbSESAKbjVv2ra/S3214Dg9xBJRxdeMNapUupZL6xnhyCEGGe4lSNk1kLwUIJ0nxLuW8DN+z8ArxETCmCIMF4zT1dQw6NMizdL//b8OSfGRehD3En6UJsmXr9DIujxvZY0COyOPNMUPnyBL6sjLzBMqlDPKBTy7w8fpRDJo+C1zfrqil9G+lDcNGPjLFuq9wGRqDpw+JM800E6lm0RCPUH3cI08CrG78Ft4e0nHeec5JGXTuJOalnPVba3CcbMcTIL4i0GbyHm9FnkHXLv6t3AGs/KX85yNN+ZCxOSts7mZuNIOo1UYCu9TaZP/BQWGdsMhYziHfM0b7qUUol4zW4o9t79/GkPkqfkO6GdNCbsf5C9Fgd2Fz5e1wcC5fmlBRQB+bkKnw3QBw2SHKFlpI3oXJXMJmLZMEhNtySoJiU5dUO+YlhxM2NTWLB7Igyi0+gMyfxF/YYLRF0ms6qPprZ5m97fNPxoktz9W7sp3/toiNvr0KTeJGVuhzvusE1Z9qHomhNYaxT7JHZyggUwa/gebhfrN3OP5f4WzXUvSE47zC4az6kmj6XY4BMKfC6Rbv0SxPOGSIoy2aO/szGlm9VJoO47KDq+7pGGYPYsT4cgyLtwVqu8zgJuXzAz6Iy6+vFEogGiePTQP6rFmk0uJmZcVLRtF82uzdIjl4yd5goVtsMY3089WZq3XdYqK7PBbUYxM5Ur0WPQlBv9L4FmyEpxhr8Z7yvukfKaSwcAznZmYz9Cu+ba6ru+izrOVDBZmbWFbAbrox/WGwbMHAC+0tIcQ3Y7EhqJ6Dev9+GBOLVwIzy4X70wvbFiHUhC5e3K5OmeTSj6aW1aS/GI7Z13Qy/z9k1SN1Np7mVTQjbLvNs48ec89oqwy6eB3VIOiDyym5sKUQQt5kWqNVKBWDwweVLm0xKK/p2CLu88Ebaa1RHRRQwk3nSfxn3+irAqKM2O7W5/k9YM7HDQhaePGuW5fdrpBU3CRHfNGoTQU+YD8Rp3FHNfb9KKIBOw5wtq7HVz1nAZCvnImmwdvz7KtWqQGrprR2tl0HGYWjxfvXU6NLHbWZP0g5t59/WnwUzcTRHaJhyD6Bqzx35QijQxxTSBx7EeCLGPB5ni7rp0pk/x5Br4Pba3NOJaIJZ0shg/ng6EiteR7/Df6qU8j0P/kWXiyMvByZerAKck5O2TTkW5ml9kbiFI8JC95j9TIbk6XAw3S8o33tFZspY6A=
+    properties :
+     x : 16
+     y : 367
+     width : 328
+     height : 63
+     caption :
+      fr-FR : description
+     anchor : 8
+     data_binding : Produit.description
+     accelerator_key : 65535
+     tab_order : 4
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_Categorie
+    identifier : 0x29c6903307278771
+    internal_properties : IQAAACAAAACBsrAwxtkw9EFyr4MJ0tsRtbsEoFOq1OC9fS3VX1W73jhr5FkaV4cL6VMQSACbXN6p4ZvIAGni7hn3SsmCbCyiwKQ3FKLaBw80GFbnsCv4nkXu9GNtmyI41H95kBojAWGzP43xil5rZ7JqXgIdH+lAIWjJiQMkdjBW83DY0rGpnu3vQ1/3GtEQz6KwrTUzH9NolxeKCORIZe3kkt3vxZ+krCATL0iPOJCy2873guHAUmZ4vqzHRfRYKk3e0Qdl9dy2fcoKprfbjqrZz1rk5IQmxCmG7VmwcoBAk0yFgf0kHNfqY0RtCBEf1MLJObRwgzAs+lrS30IReZYkjCT/sic6JsTFw1faLOwGgZM9oKps6tw5BOr9HD2Z1ksh+EtQ6eLlOVR1qwy+/GwMza+Zv3+GHcamZ3PRbTDznls10oIkVVjMIjvWEIf7W3LXe4U9q945N7isfudtAusztlXGr6bc8So7aRUTybKW3uO/NQubDT6wEqUgfTOT5n9nesyLZuV84eLqJBL6MG/bDEmYlZJp7jwgsS+4+s1/xvdlv/WJ7xdp5mdnH5fuu91P0m/NVgxhHkeL+NzGeZGD4UeMVlMY02GWFRljHEyTLFica6VWnIGI5RHL7Dv8IzCCjnZKzWFagACJqmoct5rt+xuadieH0bi0khgK08y+MlsH41Pytn6CWeIESXGZ7WcGhTFvEdIk3N50VvvWYvJ5XmPy6MS2SuXInV745dzx5hAb9lWMm2PMYvuia3o1NKULQ+SO5bZG1Vz1YlRflTWMpU7r9zxCcs63nogQ/tkiFnb3ynJnMumutSNLYlXwjzQE85bheepTPmm19sYX1SzUmmE70T/kAX3jIfil69yJ4QbnIq1dzuigi7KlYbitNr8T/wF+jbgEWf4XcSXST/J0Gi4k6Toa3NRDZ2MhTnoZmkbe/mQ1g5/VTUHkFKFqH8EZpIk3yauP2/eMjSBxDSPrWISKzd6vVYniyQ0JupXQGlzHctGKB8uESSufPYRvsDrlWd052GDZqU62fRM2pvf2TYYYLSwxQ6wWGj9hMlzo/ywEAt/tEGpEo2XcMpmwbbqs1eWcISNWA1ijN130YDjlVee4Jw1vd7hx2TOP5slzkB+gPy8NBJ6TT7n1m1wT1e2moQbV6SZbRXbnBX+A7OL3d8gA1GkicYq+qF0bsvNn1A92GnA5VTipYms7dW1hovXOKpPM42NLpsGCmJ4EgV6mL/Xu1cg4W6H7PHDBDGP75vj1qtn5Sg2cZCwS5EFZ1VH5Z+5WfvrdV4kqHzm8A/F/kKOse46U6Sj2u91Le8dmHfRoOX21HHGT3bNhJHQzdSb9JRtW4CyJjw==
+    properties :
+     x : 16
+     y : 298
+     width : 328
+     height : 63
+     caption :
+      fr-FR : " categorie du produit"
+     anchor : 8
+     data_binding : Produit.categorie
+     accelerator_key : 65535
+     tab_order : 3
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_Prix
+    identifier : 0x29c6903307288771
+    internal_properties : IQAAACAAAAA8dOgzVCqZLrv1Amm/zkEBUq4OoSucDzMcaZUCkUEWN9OYMwvelMSU9NFCm8x99VifFGETC1QeoN+GXKOIwYHR7NXsQBuCX2q/ODiPecVHncVLAcaeGKPWiqXhgq/Vktpqhos4R7aY4MODYdHkKAtBwpf4MxwvLW751yGZ7P3K4AaMsVD2TnaF4K7U3KbwucMdmd1W3Uak+4g/0g5W+5TjXHlMlwxA/Pyj/cPH/dFMv9eJ7/uae1/3gboJmi83zq5j98sXG9xv5c2nal1eLKzNZttdB8oGfcB1j9TQpDkbpGvXTO2ziWWR/na7DVRVFeP7oevZ5SwO+7NcNoMTlt6rApN17g/7BFM5dxKjQQFWyk8x5jqT7xTVfoIfUwj57zyxkpzUvqIuOVKdGuVL2hI8Zrx1IeMN7GJtO67XkBO0L1aHsNW+u9ya3o75eXcO89CNE5MHzi9UE35HkdPgUYq9iorqGNfzaYpsx4KbsEwWzSVnyW/F+gWyq+D7hGgKUCAHUeq/BKjjSCVHxDtYz1gLTgLD0dZBKvg0hsgPZC+kRtNQMCCm2Y3pZi4rd3ig1Grs86R/scTY7nhYIKFHauWVRk4qKKqkiOttS9OXB6CkxvRW8c+CUGdDnRDbY3Fm3G/ohZdfn1NaX3u3P2uhZVxve9kZ75yGXlMY5+b6hEJ+cUSTCMfToh/ACbPfNhgP9OwM1Qy7I8fWMf6Ln1BnrH06dMr+zEuEdcs1wLs2mccJPcdNOr79PUyO7jU04PsOZnoEZobYr/AnTj9WlGU+/6Mm1MuBacucTkjoHj22D0QOeNUtNaioHM/B64z5TDvTkNrpp3MonbZTsLxo7RBKmfJ0c95bPMHbaYu1lRUi+0+uTurdB0ssEzpugK8+XlqADhy+QjAChBsYwgxuC7vP49de3ouvBrTDsJ3RMLVl0xroHfue3zT/WIkNB4l8f4bhImVzdLHVJrzpEOtn7WVZhSO9HfwqhlgNijBg3I/SsTkh3Xcvwwak/45SylbsZJDP1wLhPGKfrhFsuW+s6lPD2+sVLevoQxLNavsmSbnhZxOsrAi7AZSpPrlrh/hnTAIYKDf0srS8Jt9ORYBlMHIDYVTB74dPhqZHYgR7wNitzlXaYr4QMTyaZeYya6GXLlvpzsBPQBDaEqOgY86xsMlnphhyo0lEF9w3UgKbKsYtkb58C+Bghko+BcE+AkeZlRTQ0EmXbwtb04rctvzIPhgt370W5ypVXX8VTFZF5vNw01eE0kPpKNV95P2qL2aIDtneO0d1htW5T3QDZ7z7VC5m5REmHoHRSMzIHMvLk5xOe4PULx9hYpxxI3kKBkJqnsXW11MzOtS98WP6SB809WbzQj4lpx4H1ZsPA2TifgVTlw==
+    properties :
+     x : 16
+     y : 229
+     width : 183
+     height : 63
+     caption :
+      fr-FR : prix du produit
+     data_binding : Produit.prix
+     accelerator_key : 65535
+     tab_order : 2
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : SAI_Libelle
+    identifier : 0x29c6903307298771
+    internal_properties : IQAAACAAAAAl5sSkWl23Az2Cm48R2juBOfvIPFOadBu9PAPFiafVJEaViud0QUnxiz2qDsqdZiR3I3n+inAv/HRq0hHuAJiGuNhfjMamo1fU5I7/zL/80i3iXAPJrxbY3HOB4BbXdQ0D6+WZZuJ/J2JGPvLp4wXkaQQZWa9Q8hCOJwjwvlWdssVLI/9r/q3It1awFXH3y29ws3eqZIBslf3wQtVTyQPgPCQjx5wTPNhCh+aXdnUsVrbcbjRDmTDoSmkeOWOh0Xi2CYI68ltvbkrVZ1JgUCj6TGVepZ10vsiot4z1jfFAwM8O0yQRhGXvnJZZ+eCM34Q03iqCE2alAZ44zKzrrpMOlujl67vmsDwW3YN9RHawbpw1VJLZSKEx5jdJCK9c/eblnZythyC6/EQg9V/1s9PypZoWvy8d8QgL4mOd5v7QsUjwGlOyBHPT686fq/G5t9pRuzBsQkNxepPnbtUSG9IQYa6DIdlPvZouEhNPsR8vAY6c2vXs8RcLtgsPCjCnQtnkpap6kAamcAePzPnM8c7thlDQybvEllXXak99S4Htq8c1hp9TW8smS0lX4rPpGqDRKnfbJDCCCbGf6Vcoyk+8O7UWfUXXqCQ7wFAcT7F60GGs9RE/MA/8S2RSJgJW2SXKbChhvv5Ad0KB2wN+Cosrkex06sxmj7RWIJUNHVlsNPAAG5BGD2tXLz2ok4M9y8ju0ghKcNmIqIz32Kksrn58tJtyY4DmN1JDbNKZQBu+AY0a7HE0mSxr/tN14Z60t8Q4A84DbIo5Q0eSp1RtRWYQ5FQJ3EpWWKf8NDA9NPjZeJPMH9mN4DfmCbKuARBHG3DdnNPL0OxB826KrNdVt9G6i5tlH/JbRZpLJ+jN5Av/PGouPQBXt4KLsE3tbbuEf45eN8BVMxtczVTK7BwuH4z4DuoFFbVPQDDLwOi0AHKnScnT75+uestIGc8ToqNdG2nhycnKR3Zba5WBysosG4gdZ+cEF79XrFtycH6l/DesfWXCa4lBk57N0hAHf5dfMjYzDyBkz8nwxNk8b6SC035vFYJ4OAGvhKJCnWa6xB0n1qTa5aOeeGOOL+BOI7eam1FoCRphYSt2NioLl12KhaftKb4rL/39yC9tnilecR2f6uhJ0Zc/CS55l3P4X8ALK6Qdy7DNJ90y0iy1sZ5icsuA02i4nlchfBHBcllkDG5Du/IXLIEVW0c/TCOIsL1iTcnl/FMAEmSOP5iEaXvoq3JWLdfd6tJvjqm1JOI7xN9zgGcaTsJkQjOvVo3RRKqaou4lC/lK+yXga+l7WFOYb5KA2RwmC4lfNcEhRoJaVy97ht89013fpvKl2zhsoZ/SbLg1Mw==
+    properties :
+     x : 16
+     y : 160
+     width : 328
+     height : 63
+     caption :
+      fr-FR : nom du produit
+     anchor : 8
+     data_binding : Produit.libelle
+     accelerator_key : 65535
+     tab_order : 1
+    type : 2
+    code_elements :
+     type_code : 3
+     p_codes :
+      -
+        type : 276
+        enabled : false
+      -
+        type : 277
+        enabled : false
+      -
+        type : 278
+        enabled : false
+      -
+        type : 338
+        enabled : false
+      -
+        type : 339
+        enabled : false
+  -
+    name : IMG_Image
+    identifier : 0x29c69033072a8771
+    internal_properties : IQAAACAAAACZbrGMSwlmkvflcJ3jyMkd43pDDbPv2rOHK6O1w+KTBkszny+sx5SWPyrX36hrSMZLQu5UNb970klrSHsKUjyGPo1WiiCq3ZM828AjMLlSbWGsHyugSJdaAoh/E0Y9jAA8Rv+RipJSyPa3c7OkM844np7wi26HxkjJJPRQcg324IWVaFGuroO6OHzgkg+iW3ntGa7mmoTIlTH1YOd1D7u8BsRgtuu/P6riUN+sivqcmIih4EWz0l43RlULXL7Aifm6pBGa2aUNVyUAWWkH5327VUg+cNgiNgJTkCT/mMfbR7OdzTJTRJ3dSlGIY4DnJdz4VVxShdf1Cql9RCn2Ny7JG7P/GlwjxlVx2Rgjhavbx11EE102IN0iuaV/UTfUIXge0yegHBlyPRXVzOI8L0308WAPTYX8ZNRjiFrdHFB9tzLiJLZvF0xmlJ71VggaZXNm5A8K5MD4g0A+Kunjr7mTzmw4/uxpnh8lcNYPr/9Q6pC0Ju3zqyz1l7Mz68x5wURdGfYTKHeJNQDtH537gKs5Kl9vo3lbtS0LLTWQoGIZ+Gteee10I6Vh38StdJifNBrWADrV+MYSki1FxqC6Rl+IUfc3oLJEA8ywKhLMHDB1k8HFw7PEKLUZKFK7qxAJ43qgZvJ//Mun4mdJs5y7saukS2yZ2iLen7VF4pPTDSDAXuJc265Aysd2CtC7KIipRhiruWTETjgiAaeOPvD943+QRuC+V0P/cn0CD7FmjIMJrFDKiQZWgL7MW/M=
+    properties :
+     width : 360
+     height : 140
+     anchor : 8
+     data_binding : Produit.photo
+     tab_stop : 0
+     take_focus : 0
+     accelerator_key : 65535
+    type : 8
+    code_elements :
+     type_code : 8
+     p_codes : []
+  -
+    name : BTN_RADModifImage
+    identifier : 0x29c69033072b8771
+    internal_properties : IQAAACAAAABR6ITm1889xqpBQNYbeR/ER3eZkKQ4grQ/jI6thdKC88nLUxhjXbbiv3ZU6coe+Qj/CJpj3ToN1C5W6uWx67zY6uWp1jOvR+hSybiNVEtRrzLxqR5VS5UVvvEw4mNfBA7y0jUAh+/q+k99/1BBZbgFenCFSkYL718u8Nsl8ONusjiL0GSgwxPmC2cJmgDW3gJmTfNrJik9Vt1dcp02UjJZQght4khIcAdAH3n1pZgnr6YAD/oOx4EqErt4vMF/0v59zIqmhTUxM973NiB7OrjeoRsf54WWKRRiQ/c2Jm2dXAm8okqTEXUrLn4e8wC6Zn1k+OMxPjTSPFfoor38Uwi23Lc/oPrSTxd9qOsaOPuKFeHZhqDtparYcM34gLcb+8YA1LiIY/5N5Ms0vAltXqtYO8Z+0KRx+yPA3rBDyqo0gQ16XKfK/x0nQnLjGYl74u7d0gcJIommwQn9hhTyKe83dlWvcgVN1BFyP8n68Ya8tifFHpFfRo7Tluym2IIuNsP4EOpOhciAWbelRUHAqzph8YPL2QEwyBgiLkOgZj8mLAITggOuEHUsGLEgdiQ8Q6hKvqQ5l0MpTaELdNY62VAekrddmll1wjCik6tHD5qMNkteGyYwCXJ3XyEiAK3pZMLBnA2WweOpsZrme4uxFUJwU55dYL2SdHcebDa5xzj2tY59XaqFxOZqvqELR7sgkHPl7KIqXVGsqM/82REEwdQRAW+zPa3OR1yOFK83+PKvQJ2BwEbOTmCcVBBkL50et8agqObQokCLA7O6GmzR9N/msMP0EBJnS8PKyPptj9Mz83qEZ8wLbOu5quvwAD1ZvV0kmoctMmkmtwLKDzvpCEjY0RKKU4pfSDQhKqn3BqlVl788cJFKiurg2XCMOnCTbSa8ewJylI4Bm0mhLu5xv8X7+8MDMT2Cpe0eABUlu2WaDmVo7VMORdf7n+0c4pH+QvId/58HGz/zyZ88cPlr9RuiJ491R6Yt
+    properties :
+     x : 312
+     y : 92
+     width : 48
+     height : 48
+     accelerator_key : 65535
+     tab_order : 0
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        internal_properties : IQAAACAAAACRYvHasWBzgFvC64BQeCKW4QySr99GViZMsw/9E+zZChhgj8tnAg6U0kPF/5zShngsf5gQmwz/ZWGGv67I0y0zEZv/4TwB9cX0GN9wHeQ9H+HyTFBKQ4gXf383KX9/oarOZLyvsnJR6hM2XaZ2otehUnKgyT1TXjCG1HwwKY09uVPh/387XK5MzCoA2b5r+UnPYHBIvLSM2dB91z4Ycwe5T/mnAxiVMD+7xVbnGLtb33UtL73+Cn/pL3d9DG9q51TdPGL5pRI0mlWuLOFfTA/AY/sJtyY1DnP8p/iYhi0hm76EfXl2g+ecLvmxUY/frXpGI0nShxkhSQ+YEd9zf3FrI9K1XZKpi+wde+VMt8j12ZA1wmlsPe6mWEGpLV8BJ4XlbFYcRtudgFxjfbhv6h97FYu32PN8A15jA6TO2eX/bPFpXkz1pYoonF4ScaPRqZhD3ebB00GHTE8LPZoGyJPbineWbRjRe8jCj3VcZciKnhe0cH5RsgO+ITotbhLyUoxShzcglDuYGVKF5P7TZB4ro95SP9ajA8K9pzaWLr192k8NFfPGv02TcBJvfMOO8G9j5k/DWaVWw9gnWj/mhFv49bQ/YICBfDnAQ+zThl7gKp+9my/PCSgLMdle8xjWuegqpTA01KEgYayxXfe20l5n6tYxRDbbJwDkMmny0prk
+        code : |1+
+         // sélection d'une image dans la galerie
+         sCheminImage est une chaine=AlbumSélecteur(albumImage)
+         
+         si sCheminImage<>"" ALORS
+         	{IMG_Image..LiaisonFichier,indRubrique}=fChargeBuffer(sCheminImage)
+         	IMG_Image={IMG_Image..LiaisonFichier,indRubrique}
+         
+         	SI pas EnModeSimulateur() ALORS
+         		fSupprime(sCheminImage)
+         	fin
+         FIN
+        type : 18
+      -
+        type : 161
+        enabled : false
+ actionbar :
+  name : ACTB_ActionBar
+  identifier : 0x29c69033072e8771
+  internal_properties : IQAAACAAAADfqwrhn9+JrvtLsiZqJ0i8Uze4QJa50Pkz9rEMsrDbwT0AV5JYNg/q92Q1T5B/Uzk4b9yIa0bE+BMZiaIwCERRdjx8U6B8GSxv2QRxL9rM4GtfqYArPKbRE/zqWuVnidKWRveBCgD/NLIXk9Eigx9LwYj0oSyzZY/6VA1I2COtLKljrSJAkIJC6/j4ilLFsVGx88jQjCnsQgxTfrY9wQABQHXkDXw9MBNNjw+bmCjaFkA1aGMgB+7ifB5cxcI5l25qKx/rDTM+IxA04/B3af9OzmVetUOWdTcEo88lORthb04a+2bdber1O+HnSG1s7/+5EisBwsbuiGr8I3g=
+  properties : {}
+  controls : []
+  code_elements :
+   type_code : 125
+   p_codes :
+    -
+      code : |1+
+       Produit.libelle		= SAI_Libelle
+       Produit.prix		= SAI_Prix
+       Produit.categorie	= SAI_Categorie
+       Produit.description	= SAI_Description
+       Produit.photo		= IMG_Image
+       
+       HAjoute(Produit)
+       
+       Ferme()
+      type : 18
+    -
+      type : 229
+      enabled : false
+    -
+      type : 239
+      enabled : false
+    -
+      type : 240
+      enabled : false
+ menu :
+  name : MENU__Menu
+  identifier : 0x29c69033072c8771
+  internal_properties : IQAAACAAAADRRRHbXBa1NlFeYpLn0TrLqG8kkKza96mr9KnuSHx7jqrivmhbUmMGzXwqd7q9hr7apiNaB2IH/2jnaAqTUpx3x7ofQ+m+8ubiy4eax35Jjz8TVf517jWpfc5xKk9qkDuWlOYQrrT4fsG6KG5dwuhHtKEmbY51KtVU0Kh5bhza8GBTz/bW5iLNpGArv4dSvjCYBlChW7kQwXXHkoJNzZ4VwHDpqcQDe3L+Exl5oM8s1nOLyak/GtA1wK7tqyZqRYze4oMXyhh2HM4tmQPbqklUeILtXfdDIc0T8N2AAEBAyoSA
+  properties : {}
+  options :
+   -
+     name : OPT_OK
+     identifier : 0x29c69033072d8771
+     internal_properties : IQAAACAAAACHMvanCRVPEgMPSDhm8B4e3cmO5hhKgvecJirC/l496QMiNrxHC8+UQjSZ9Bjq8kvDtXbyagMbKzHIM9ZYT/MlrrDsYaZEfxVkIa3VRBXp+aoYovL4FtGXouPKZkd7Y24Qot/LloKPAdYVtio5AHIpkiFHbR7f+3P9yfaoTi4KrGRl7Rwd+9NH52qH/5mdWSz+obopcwUv0KAeZaeCPARlChAJ2DOSE/gnYMwIycudHySR3n1nRJoJTTA589LsZNf3EWtFolxMAqVMrqNlrvW157MeCHC3Xt1pgvyxMhfPRDyMzWX8FFMkJc0=
+     properties : {}
+     code_elements :
+      type_code : 26
+      p_codes :
+       -
+         code : |1-
+          Produit.libelle		= SAI_Libelle
+          Produit.prix		= SAI_Prix
+          Produit.categorie	= SAI_Categorie
+          Produit.description	= SAI_Description
+          Produit.photo		= IMG_Image
+          
+          HModifie(Produit)
+          
+          Ferme()
+         type : 32
+  code_elements :
+   type_code : 26
+   p_codes : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAAB9cjsl/XUI8NR6aR7wMBrRl7VMP87fvjDOA0xCgJ+5lkoOIcv+cKvHGAzCOddBbqnB4VAjOBUYGpuxIg34wzmFCSSBlUxgxvKfrIs9rtPvYpMel7x2lsUeWEDSw4dtelDx
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1-
+      RAZ()
+   -
+     code : |1-
+      <§rad:1§>
+     type : 34
+   -
+     code : |1-
+      <§rad:1§>
+      <§rad:1§>
+      <§rad:1§>
+     type : 165
+   -
+     code : |1-
+      <§rad:1§>
+      <§rad:1§>
+      <§rad:1§>
+     type : 177
+   -
+     code : |1-
+      <§rad:1§>
+      <§rad:1§>
+      <§rad:1§>
+     type : 180
+   -
+     type : 230
+     enabled : false
+   -
+     code : |1-
+      <§rad:1§>
+     type : 2
+ code_parameters :
+  internal_properties : IQAAACAAAABjgj3bEJjIrzoAoRddy9HnquNLCn77TkMm56GWB3gvZGxAVvRSSpl/+RYEGgS7BF32cCUbfvkuoLndiqRimOe5P3WkMjOITaX1fAdI1uun7FB77oeaBQ==
+  original_name : FEN_Fenêtre1
+resources :
+ string_res :
+  identifier : 0x19b2917c000f4455
+  internal_properties : IQAAACAAAAC2hoYx1W5O43Nata7Qs1Fd9dIRGTGbHAmyaEtT4n7VEzwEd3hn4oJ4Ruw/IsFQNZ6x
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

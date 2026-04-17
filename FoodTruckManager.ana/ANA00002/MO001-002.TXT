@@ -1,0 +1,4 @@
+//MO001-002.TXT ANA00001 TO ANA00002
+Produit		TAR	188	nouvelle taille enregistrement : 188
+Produit	photo	RUB+		photo est une nouvelle rubrique
+Produit	description	RUB+		description est une nouvelle rubrique

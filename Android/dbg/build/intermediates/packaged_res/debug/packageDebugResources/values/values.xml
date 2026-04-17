@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">GO FoodTruckManager</string>
+    <string name="package_name">com.masociete.foodtruckmanager</string>
+    <string name="splashscreen_title">#APPNAME#</string>
+</resources>

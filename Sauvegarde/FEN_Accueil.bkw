@@ -1,0 +1,191 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Accueil
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Accueil
+ identifier : 0x29b2979717ca1dcd
+ internal_properties : IQAAACAAAAAC3cwu6GBfWL91nD8y2E5I+aE/M5P7iaKI5FHXqtivxybLjBTPgL5RW0qwalsDgcfg8ibZn2stilSZVKgD+XQZClOu2PXBm67ma7fFdj15pNvawNbX13Tsn1XdPDVFx3MwlTrSAgJxwFuDtDb2Ofv99M8UJVzDElSDJq49jMDBgxckZd+m2J0JVN/rj3JRTLsvgLuW99rmsTvaVEE3nJ9O40VRsCSyRlmgErQIBW5km9/8wnym4KLVjJMeKxzQ+bytgs98AI3zjUQjC3tw31W3oapq4ksQGywDst0yIbv+Kztamvn7yYEfA9WS776bs11fv6PNwcdbOD3CcSXJYT4862KNYvsDcgDQu7T8KZt8i65cA0pyt8wmpfgx/pz3srjno/qw2UiQT928gAHy70vTjs4d3OLp+J9sNoAjsy9orubU/dYrCOouXBXoiMdr0IT78PVO3HtgB8epLxwGQSkTJQZvZ0julxwPQF99bWq+O6EhbZImZj2ONfnUGO/mGN3T1o9F7v609HvoRfZVy5yr0QfgMRAtUVJxGKm8ULNGb5dDHCRSycOlXrX2zZDLvqBlg3zeXbLFBs35pgVIQZudQHTLCNlpoepvEGZx2lnz9ACaCVwTaUnMKWZDZ2d8Jfzq8p9XmmEhTP20XR8noJuupRN0vl7fFWiLOTaXhhFlw92zIrOIPykV4aKa0fioCsr258sIabkcPIObyJkmxy+Zy8l9HDOjZzzB/R524NtYH31AvnB5hFo9U5HzKFeZdfbmwUXqHqfJhkOxbiOTYGUOXCLxwWu3P2TxmLYbNILDUY7T/93sI7nihcZjmF3aZfsEqQYpuTIG3RrG3dzrpWu3H6iqcIivtB/N6rejlZ4EE7IPUQQg3dk14EM8b9GwEQWEiYJzNe8QgCxkbu7dZC3fAiSBcYU=
+ properties :
+  width : 360
+  height : 569
+  heightMin : 650
+ controls :
+  -
+    name : IMG_SansNom1
+    identifier : 0x29b297b519f294c2
+    internal_properties : IQAAACAAAAD+gAt3BcuMCHHl/3XBE75nuaJ1yrWfGRGtNIrFmOHgwHvFol6Vflz4H6TOqc0ta45ZJrR4esR62QAoLXO0P0/TpojXqjHzGT2z/ly8lbACwlw25sLltodjjayWSi575H0ZFjOZKL9YXI0Lv4+udOrbTDZH+xJ+O+c96HtqRVyVkSxaEYNvthrDrFDnPGYwnCQyyH6w+KVUy8inP6U1EfOxDbLnLaZus55JaF2lezyWo9gcFYdtPozq10nc0Yg3HVyFpLBxHg/adn6bAnbB/95nhVV8O7tiF1HC3WukpI7MFEDfzP90NMStTx7Ssz1VN0mHxbXIvG/irTjXTX7IZEjIHz4+4M7V6RoSL4MUAT8MZCiLUhj71BbGrbenFejBKvmKJTHOsp0Piwcbup9HcTt3n8+byTqHaZP5aCRDEaGzVNlsF3u8HsgC/Hc/+Io65/Cqlw7uydb6FT2gEA5F0wxzMi3/pUd8qcXgsyE0HbJPDIPMuYtjS+N4ICopxaMVDdgZoYTyFbQLJrHd4uznPeGkARMxJMkboSNLfkYeCCuysOAl7Br6dQ28ju4/mRel2Y3/Yi4WzqgsB9cMw3USaprGalgoYm1/IfTZ6BhcAI+CV651gV+6AZblvvtiFBjMyDD76lXZQ98PGkNcwdMycCmSXlmgsOE3WFBw4ftlanPrFmwaBfxdukit0YxNIlt0k9dVEue5udWdrM8ibFvBHgm6mui6sLR106tsTnWrHZ0oQY0EebokS212AbMFvTt1CR3iBGqTsf/0aiE3EFItNCLLgZP7s/wzu3cHSr2JIYORUg==
+    properties :
+     y : -7
+     width : 360
+     height : 372
+     initial_value :
+      fr-FR : .\logo_foodtruck.jpg
+     tab_stop : 0
+     take_focus : 0
+     accelerator_key : 65535
+    type : 8
+    code_elements :
+     type_code : 8
+     p_codes : []
+  -
+    name : BTN_Validation_auto
+    identifier : 0x29b297e71a1357d4
+    internal_properties : IQAAACAAAABOwqDyQIAEvNhnCch5C+VplPnSohcZKHpHlExTCSo88vR0VUKZp1UGiplOQrfV8xjMC+hyvryNxa2KzbdewWHCThjrpbLrGwHo7teedxsE/Q7uy5C6f8aX6siIUjvLbuvgcS50FHbmanmMGcG6UCUtwBhWsRt5aZyZlCSM1JDXxooobSw7HAySU6uUyA1dZQulEjM5zoElBSIeJREZ8C2WAuhgLEYtBT+YSNYUZfx5S46rtK/R0MUvt+0pavoRKQ3P1TYT1FFL32MN7BIGB50pnbpj0VnUBYctLXzd5kXL7etIzGCmFN6A8NUi8of6QhA/r7QEizlcSRwMQkBMrGvnvEWVzAedQw6QvNBAbbkvXz6qVH+g7BVtpuq8Qeo9jgHmYZKp+1532s3FfInMm1oYbzW1UcAJs/GSvwMAlRcNw2rExOUfRomfFTa1Ewh5QuhjFrT1ibCM8d0qmE5q0M/OmmKJGUVL9//eBXocyoEaKwfYdXN+YGTye2cLlIjE0U+FaOS7ZVUrJ2p5jAT724zUVb0vwU16YQ7AFkj7lVsG32ty+8QC8nGYK8cq5U3At0gFw4eALibRqLd5DpwfMTAzAJbu6SacKdF35zYTBYgOLD58+b8ZfxqrevMErGkaU4xdR+yLRduFATW7UoDrnoJdQqYPhZFG1Np1L4hi+LBtGG+K4CRRgRUjxuKu5b2nNrWadrgn2icgw4rbgqKbr7yrPcPd17zQz7Jx+/rvTIKw5nmLyh1OiE4kI43JJau27YDjFCdFn3mUIPHY2qqVgFcYodPqhjG72h/qaJ8tBcyqaPKd+/goOhzt2nXv2FCGkqdB97h6ZF+gNaujLKsvJamA4JNo/PqwDHIUuwEP/qyLOZ2Votvxa+n/2Lj/LrXIlvteLJjtlRJO3WPGHBTInJpJse2WkoAl7lC74i8BJ6/3COcpJw5KCGX3cMJsBQIvOglhUPuBBLWbSxqQ3mnAZ1nVleYM/uZRKRr33hIZhGkciihZ4jWjcaLIpJw=
+    properties :
+     x : 102
+     y : 439
+     width : 157
+     height : 48
+     accelerator_key : 65535
+     tab_order : 0
+    type : 4
+    code_elements :
+     type_code : 4
+     p_codes :
+      -
+        code : |1-
+         // Durée du compte à rebours
+         duDuréeCompteur				est une Durée	= 5s
+         duFréquenceRafraîchissement	est une Durée	= duDuréeCompteur / 100
+         JAUGE_Jauge					= 0
+         JAUGE_Jauge..Visible		= Vrai
+         BTN_Validation_auto..Note	= BTN_Validation_auto..Libellé
+         
+         TimerSys(CompteARebours, duFréquenceRafraîchissement, 1)
+         
+         	procédure interne CompteARebours
+         		JAUGE_Jauge++
+         		duDuréeRestante est une Durée = duDuréeCompteur - (JAUGE_Jauge / 100) * duDuréeCompteur
+         		BTN_Validation_auto..Libellé = BTN_Validation_auto..Note + " (" + (1 + PartieEntière(duDuréeRestante..EnSecondes)) + "s)"
+         		
+         		SI JAUGE_Jauge >= 100 ALORS
+         			FinTimerSys(1)
+         			JAUGE_Jauge..Visible			= Faux
+         			BTN_Validation_auto..Libellé	= BTN_Validation_auto..Note
+         			BTN_Validation_auto.ExécuteTraitement(trtClic)
+         		FIN
+         	FIN
+        type : 14
+      -
+        code : |1-
+         FinTimerSys(1)
+         JAUGE_Jauge..Visible			= Faux
+         BTN_Validation_auto..Libellé	= BTN_Validation_auto..Note
+         Open(FEN_Tel_ZR_Produit)
+        type : 18
+      -
+        type : 161
+        enabled : false
+  -
+    name : JAUGE_Jauge
+    identifier : 0x29b297e71a1557d4
+    internal_properties : IQAAACAAAABaIPxuT8HwlmVcF3VCA15rid1deK5z60ricDXVnUnguQWTaa26/RcAN4EppQ+fGC7SScZwnvVs3AOXjjicLJYCNq7jCnO+UUEchp/K1+aY4HctIc68IgxxB6c5VIW7PyOkpTVsO4vOWQ23Gew9T+DI97JYcYNvzK6nGv2D7dtLlCD1FstWd3MCedq4kxVWfHDp6d+5FPVoOn7hPglcYEt9MttaQ4FsNfI7iYQVwJ6wqWSUNPZa8QDOTc/LCG1Us3MW11ST52gRUkBlhRfRlvptc7CiWJJ5z/t6q58IKZYOY7RMDaraMf6MjmZo17NBXL7TUh5dztP5BrkJ0rnFIliP0XD20aMDN6lY7YHcRIpo4iXgi1nfId4cLPYDoq7YsdobaIOqItbVGsGPrASGXXzSDfPf0+8fOz25XMHUJxdLoGrC4z4ijIYqricIUzLsiY1/RL8G2QukO+WPD7Rby5yjgt/fa9VQRrbCLNhIf1V2VPOeVLEjeYP51IBzUk33ZEDDVpUJ1DQ0SDZsbiRwETu8baW9gwO0wvN5EW3YUVOC089tNnVksA1SQ1LcvkOFgokm3u4nYlKt/XB4a6uiVXa36TYgN1kMzTHcAsvJ7NOsn4S9vbYsjJxSML8y7SXOYVx+41sgISPZYTWVBz4lWlVsLM61HJv4W3PXbRuSXeCBf/HV3lEB3pCMCxKqnH240RXpDJdAQnNyyNacvvjmzzi5+RFfOaa3dYhpK+1XEy/+H3+OnkODsrOxDA/Io0fmXuIyajKrob/6A/emrMSNwp7Hyfdj0NRxEqHWrEPuDDomoZsi1LKccQvoxgKLBL9iU6GbuLX+s/wAdWGCWr8GUFnoadZ2RtqJ8uh5kPZqWxBYN/fLKuNW9miOHvCO5+JxvNwoVdk=
+    properties :
+     x : 103
+     y : 479
+     width : 156
+     height : 8
+     caption :
+      fr-FR : Jauge
+     initial_value :
+      fr-FR : "30"
+     tab_stop : 0
+     take_focus : 0
+    style : {}
+    type : 10
+    code_elements :
+     type_code : 17
+     p_codes : []
+ actionbar :
+  name : ACTB_ActionBar
+  identifier : 0x29b2979717cb1dcd
+  internal_properties : IQAAACAAAACjKeeGFHsxACoDGgI0102JxqYqW8ns44bsztxTflm7duDIv63wOV3QWgw/YVM8T1m9hRXvOqUv4cTs/XjV5Iu0yVO1dBM5OAyhD8Iu2ns6GqKJCqFB0QwPelEQKIjaky2p2hiw/TgpAoNOrvMVkIYrNfzuQv0NffmcWpSYBz7v+vPw41vHU9HBBqW8UO2w0q2a5AFTWyGN4aJzTDYlsg8vkX36orcby9m/WIlF1aRQBN85Cl16Jf1OG9dIBHTMZ/kbyg71u94Wx/2MmVX3EE3KlEn/CIUfDzSEVaY1Mlesx6ug+p/MkGjXCdPTaT+rJiMTmlYnw2itnMGVjhx4
+  properties : {}
+  controls : []
+  code_elements :
+   type_code : 125
+   p_codes :
+    -
+      code : |1+
+       
+       
+      type : 18
+    -
+      type : 229
+      enabled : false
+    -
+      type : 239
+      enabled : false
+    -
+      type : 240
+      enabled : false
+    -
+      code : |1+
+       
+       
+      type : 17
+ menu :
+  name : _Menu
+  identifier : 0x29f8144500a4e5ba
+  internal_properties : IQAAACAAAADRRRHbXBa1NlFeYpLn0TrLqG8kkKza96mr9KnuSHx7jqrivmhbUmMGzXwqd7q9hr7apiNaB2IH/2jnaAqTUpx3x7ofQ+m+8ubiy4eax35Jjz8TVf517jWpfc5xKk9qkDuWlOYQrrT4fsG6KG5dwuhHtKEmbY51KtVU0Kh5bhza8GBTz/bW5iLNpGArv4dSvjCYBlChW7kQwXXHkoJNzZ4VwHDpqcQDe3L+Exl5oM8s1nOLyak/GtA1wK7tqyZqRYze4oMXyhh2HM4tmQPbqklUeILtXfdDIc0T8N2AAEBAyoSA
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAAC4z/hstMRBK8udCH3f0TvOtlYtXu30dtZCDfbksFl+dexaCBCcQF0L5uSiFcmt0geAgnEMiYTV31bSw06pZzgsXLgsbCPpLT30nzaez7KOg7I9tp2XtebBP2eJFNA0PZW0
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1+
+      PROCEDURE MaFenêtre()
+   -
+     code : |1+
+      
+      
+     type : 34
+   -
+     code : |1+
+      
+      
+     type : 234
+   -
+     code : |1+
+      
+      
+     type : 165
+   -
+     code : |1+
+      
+      
+     type : 177
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+   -
+     code : |1+
+      
+      
+     type : 2
+ code_parameters :
+  internal_properties : IQAAACAAAADBBuQRKSczGpvii8QobmpymGG9cH8bLdpGPxg8VghoOLyEUEHCl8PBt6vxiJ7koLmm5AA8dOHm4NCBg6WxxAKnHcBvq8UzR9XrJE2hyX3Oe7USEAHuiFvE4ws=
+  original_name : _11
+resources :
+ string_res :
+  identifier : 0x19b2976e01897eaf
+  internal_properties : IQAAACAAAABD22WRYUC80AqlSMwo5uqW0CW0/6xfOFPvshtHiRm/AS6SmiNtP3CHQXT7qf/JhNwLyWFbC1VKOH6o
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+

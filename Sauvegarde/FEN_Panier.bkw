@@ -1,0 +1,105 @@
+#To edit and compare internal_properties, use WINDEV integrated tools.
+#Internal properties refer to the properties of controls in windows, reports, etc.
+info :
+ name : FEN_Panier
+ major_version : 31
+ minor_version : 0
+ type : 2
+ description : ""
+ subtype : 0
+window :
+ name : FEN_Panier
+ identifier : 0x29df5a5f1d5ce9ef
+ internal_properties : IQAAACAAAADY342mys8/IGpKBR8E4HSzoHa8r0LCKJp8T/LlVkOhXXwr76uDh/LwOPapWFOcvH/NNsW9jBqorqPooFj09+r38SeqxDDeL2KLAirs5LkpGXSxUsUDWG3AJItEoA1ky4/mkX7PReJOSHEsyquiNQ2qlAFkqVq5f53I0CMksISv0amDKnugDzhfxEPVFn6JbOWJ0Tzw+ciBb59ARzGcY8zAb+C4CtEAESRKEAGlRl9W6Fc1WmbigHBPEPHNyWz7k9L5Cfi6duTPqbOgg05vrVnOh+rD6fk+VBIXyVxFLk594mzoG1kki+uMR2hKFVrAMEsngcxZsnBQXrDCj52WsMTI9t+kqfhlXQwVe9EZMEa42f759/tUijGJw06GIgHjVUVbCUVdYXt9v/5nzFIoAaXa4BnQ+mkE56mdVzeW6xJZcs6NNC2MJ7RPvFIe2B2gYVIjTTVJAYkw2TbHZRPfHcvYXNOmDXihEh+8QpzYfrBbf0KfQK1nWFgeHjQ6XTuOWOEKXl5Iyak+kQAvMts4M7Pkd+XaA/3hvn8w97agoDObjI1UlkOpY9z4WP7Jf3RszOhY0UjdaEglv9TTTXH4RgWjgEH0ToxuJxAOwjVAFLf0fU7zWjYtJ3JEWkpc27339Kig7YEZNatkN17JE1q9Sqx4QFvSNzPMtP14KF5Z1xNLfVHIlYSTf7Q09LjhV9HIs52gNRarEOIfJByDzp6E1eDFGUbnJn2V4jRBvavIWDT94BGYrqtvWTyfWP59pFxNU2ab9XuXUjqzU6gATE85IQ91wG98FHV7BSl2sBf4H4k90X19QfdS8E0h2wb25Y9s+GteGYvgalhVDLBEXGHuxY29cFXllGICYHiRVEZcjzuAKlxR2aGddSRmT6zm42HdD+Lvg1JZpaKqV2Ep0nU9PLxAUDrdmg==
+ properties :
+  width : 360
+  height : 569
+  heightMin : 650
+ controls : []
+ actionbar :
+  name : ACTB_ActionBar
+  identifier : 0x29df5a5f1d5de9ef
+  internal_properties : IQAAACAAAACYPppb2WwCMXtS6XWFwlh28/NhvB49UMshFWJzNb4E4WPf5EiryKjPLW0MAnYxwNg8gB6GkWRmfNPpBpFskbRraONPc9V98hx58TiCnsMGWC6Hhh+x54CTXqdSUJCeA3MB/OBigca1Aqf8mKeJ/LZl6VoieMU3HRlMBKowlwpSXRRhHHC+isrSB7i3kZjnJQCHaf60BjSajm+aC7tsPfoauuYfK1r+qEbYq0yOqDtLB4Cqr64NYPJjTABhIz/V3ADAZ5cErgd1kFqpfqQ60ZKJ3aKkeyScgr19Xh+IedS5PjhlP9qH3buo3viIvEqwGxZka6dWklmcjfZawydD
+  properties : {}
+  controls : []
+  code_elements :
+   type_code : 125
+   p_codes :
+    -
+      code : |1+
+       
+       
+      type : 18
+    -
+      type : 229
+      enabled : false
+    -
+      type : 239
+      enabled : false
+    -
+      type : 240
+      enabled : false
+    -
+      code : |1+
+       
+       
+      type : 17
+ menu :
+  name : _Menu
+  identifier : 0x29f8144500a4e5ba
+  internal_properties : IQAAACAAAADRRRHbXBa1NlFeYpLn0TrLqG8kkKza96mr9KnuSHx7jqrivmhbUmMGzXwqd7q9hr7apiNaB2IH/2jnaAqTUpx3x7ofQ+m+8ubiy4eax35Jjz8TVf517jWpfc5xKk9qkDuWlOYQrrT4fsG6KG5dwuhHtKEmbY51KtVU0Kh5bhza8GBTz/bW5iLNpGArv4dSvjCYBlChW7kQwXXHkoJNzZ4VwHDpqcQDe3L+Exl5oM8s1nOLyak/GtA1wK7tqyZqRYze4oMXyhh2HM4tmQPbqklUeILtXfdDIc0T8N2AAEBAyoSA
+  properties : {}
+  options : []
+ languages :
+  - fr-FR
+ popup_menus : []
+ message_bar :
+  internal_properties : IQAAACAAAAC4z/hstMRBK8udCH3f0TvOtlYtXu30dtZCDfbksFl+dexaCBCcQF0L5uSiFcmt0geAgnEMiYTV31bSw06pZzgsXLgsbCPpLT30nzaez7KOg7I9tp2XtebBP2eJFNA0PZW0
+ code_elements :
+  type_code : 1
+  p_codes :
+   -
+     code : |1+
+      PROCEDURE MaFenêtre()
+   -
+     code : |1+
+      
+      
+     type : 34
+   -
+     code : |1+
+      
+      
+     type : 234
+   -
+     code : |1+
+      
+      
+     type : 165
+   -
+     code : |1+
+      
+      
+     type : 177
+   -
+     type : 180
+     enabled : false
+   -
+     type : 230
+     enabled : false
+   -
+     code : |1+
+      
+      
+     type : 2
+ code_parameters :
+  internal_properties : IQAAACAAAADBBuQRKSczGpvii8QobmpymGG9cH8bLdpGPxg8VghoOLyEUEHCl8PBt6vxiJ7koLmm5AA8dOHm4NCBg6WxxAKnHcBvq8UzR9XrJE2hyX3Oe7USEAHuiFvE4ws=
+  original_name : _11
+resources :
+ string_res :
+  identifier : 0x19df5a56011fc64a
+  internal_properties : IQAAACAAAABD22WRYUC80AqlSMwo5uqW0CW0/6xfOFPvshtHiRm/AS6SmiNtP3CHQXT7qf/JhNwLyWFbC1VKOH6o
+custom_note :
+ internal_properties : IQAAACAAAAA4zjYLyWv3dktwUyAundgOH3+4/XziLlqiaqgwr4Dmp0Dm3KP264JgDg==
+rad :
+ internal_properties : IQAAACAAAACZM/kb7IvKRWO4ZaUcQrDzKT854FAu0KdYt3OnizA/nBqITcp+
